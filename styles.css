@@ -1,0 +1,245 @@
+*
+{
+	margin: 0px;
+	padding: 0px;
+	font-family: sans-serif;
+}
+.banner { width: 100%; height: 100vh; background-image: linear-gradient(rgba(0, 0, 0, 0.75),rgba(0, 0, 0, 0.75)),url('images/soyabean.jpg'); background-size: cover; background-position: center; }
+.navbar
+{
+	width: 85%;
+	margin: auto;
+	padding: 35px 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.logo {
+  width: 200px;
+  cursor: pointer;
+  filter: drop-shadow(0 0 8px rgba(22,163,74,0.8)); /* glowing effect */
+}
+
+.navbar ul li
+{
+	list-style-type: none;
+	display: inline-block;
+	margin: 0 20px;
+	position: relative;
+}
+
+.navbar ul li a
+{
+	text-decoration: none;
+	color: #fff;
+	text-transform: uppercase;
+}
+
+.navbar ul li::after
+{
+	content: '';
+	height: 3px;
+	width: 0%;
+	background-color: #009688;
+	position: absolute;
+	left: 0;
+	bottom: -10px;
+	transition: 0.5s;
+}
+
+.navbar ul li:hover::after
+{
+	width: 100%;
+
+}
+
+.contents{
+	width: 100%;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	text-align: center;
+	color: #fff;
+}
+
+.contents h1
+{
+	font-size: 70px;
+	margin-top: 80px;
+}
+
+.contents p
+{
+	margin: 20px auto;
+	font-weight: bold;
+	line-height: 25px;
+}
+
+button {
+  width: 220px;
+  padding: 15px 0;
+  margin: 20px 10px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(90deg, #16a34a, #4ade80); /* matches brandname */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: all 0.4s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(22,163,74,0.6);
+}
+
+span
+{
+	background: #009688;
+	height: 100%;
+	width: 0%;
+	border-radius: 25px;
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	z-index: -1;
+	transition: 0.5s;
+}
+
+button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75px;
+  width: 50px;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  transform: skewX(-20deg);
+  transition: left 0.6s;
+}
+
+button:hover::after {
+  left: 120%;
+}
+
+/* Existing CSS unchanged above... */
+
+.contents h1 {
+  font-size: 70px;
+  margin-top: 80px;
+}
+
+/* Add gradient font style for SOYABLENDZ */
+.brandname {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+  font-size: 70px;
+  background: linear-gradient(90deg, #16a34a, #4ade80);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Smaller banner for inner pages (products, gallery, contact, etc.) */
+.small-banner {
+  height: 40vh; /* shorter */
+}
+
+.page-content {
+  background: #fefbfb;
+  min-height: 60vh;
+  padding: 50px 20px;
+}
+
+
+/* Products section */
+.products-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background: #0e0e0e;
+  text-align: center;
+}
+
+.products-section .brandname {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.products-section .tagline {
+  width: 100%;
+  margin-bottom: 40px;
+  font-size: 18px;
+  color: #f5f5f5; /* light text on dark bg */
+  font-weight: 500;
+}
+
+.product-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 280px;
+  transition: transform 0.3s;
+}
+.product-card:hover {
+  transform: scale(1.05);
+}
+.product-card img {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.info {
+  padding: 40px 20px;
+  background: #121212;
+  color: #fff;
+  text-align: center;
+}
+
+
+/* Gallery grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background: #090909;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Contact form */
+.contact-form {
+  background: #121212;
+  padding: 50px;
+  text-align: center;
+}
+.contact-form form {
+  max-width: 500px;
+  margin: auto;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.contact-form button {
+  width: 100%;
+}
+
