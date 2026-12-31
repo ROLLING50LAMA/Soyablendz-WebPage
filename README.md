@@ -2,6 +2,8 @@
 
 A responsive multi-page brand and product showcase website for **SOYABLENDZ** (soy-based snacks, paneer, and flavored soy milk), built with HTML5 and CSS3.
 
+**Live Demo (GitHub Pages):** https://rolling50lama.github.io/Soyablendz-WebPage/
+
 ## Pages Included
 
 - [`index.html`](index.html) — Hero banner, brand overview, and navigation
